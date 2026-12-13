@@ -429,3 +429,14 @@ AI-assisted support was used for project organization, debugging, software workf
 **Magnetic Levitation Control System**
 
 Modeling | Control | State Estimation | Simulation
+
+## Project Authors
+
+This project was collaboratively developed by:
+
+- Tuyan Alimler
+- Elif Ergen
+
+Department of Electrical and Electronics Engineering  
+Muğla Sıtkı Koçman University  
+EEE4525 Control System Design Course Project — 2026
