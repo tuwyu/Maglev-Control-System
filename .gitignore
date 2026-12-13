@@ -1,0 +1,31 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.slx.autosave
+*.slxc
+
+# Compiled files
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Simulink generated files
+slprj/
+codegen/
+sccprj/
+
+# Automatically generated results
+05_Results/Runs/
+05_Results/Manual/
+05_Results/Cache/
+05_Results/CodeGen/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

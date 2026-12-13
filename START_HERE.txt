@@ -1,0 +1,42 @@
+MAGNETIC LEVITATION CONTROL SYSTEM
+============================================================
+
+START HERE — PROJECT EXECUTION GUIDE
+
+1. Open MATLAB R2023b.
+
+2. Set the folder containing Maglev_main.m as the MATLAB
+   Current Folder.
+
+3. Type the following command in the Command Window:
+
+   Maglev_main
+
+   Alternatively, open Maglev_main.m and press Run.
+
+IMPORTANT
+------------------------------------------------------------
+Always execute Maglev_main.m before manually running any
+Simulink model.
+
+The main file automatically initializes the physical
+parameters, controller gains and state observer matrices.
+
+It executes all 15 calculation stages, runs the relevant
+Simulink simulations, displays figures and saves results.
+
+No additional setup is required.
+
+DOCUMENTATION
+------------------------------------------------------------
+README.md
+    Project overview, execution instructions and results.
+
+06_Documentation/Project_Map.txt
+    Detailed calculation stages and model descriptions.
+
+05_Results/Runs/
+    Automatically generated figures, tables, simulation
+    data and calculation logs.
+
+============================================================

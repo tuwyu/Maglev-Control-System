@@ -1,0 +1,166 @@
+MAGLEV CONTROL SYSTEM — PROJECT MAP
+============================================================
+
+PROJECT EXECUTION
+------------------------------------------------------------
+Maglev_main      Main execution file
+Maglev_setup     Project paths and environment configuration
+
+CALCULATION PIPELINE
+------------------------------------------------------------
+01  Maglev_parameters
+    Physical system parameters in SI units
+
+02  Maglev_equilibrium
+    Equilibrium point, current and voltage
+
+03  Maglev_linearization
+    Nonlinear state equations, Jacobian matrices and
+    linear state-space representation (A, B, C, D)
+
+04  Maglev_analysis
+    Open-loop stability, controllability and observability
+
+05  Maglev_parametric_study
+    Exploratory third-pole parametric study
+
+06  Maglev_poleplacement
+    Full-state feedback and pole placement design
+
+07  Maglev_integral
+    Pole placement with integral action
+
+08  Maglev_integral_parametric
+    Fourth-pole parametric study
+
+09  Maglev_observer
+    Full-order state observer design, state estimation
+    and measurement noise analysis
+
+10  Maglev_lqr
+    Linear quadratic regulator with integral action (LQI)
+    and algebraic Riccati equation verification
+
+11  Maglev_lyapunov
+    Lyapunov stability verification of six linear systems
+
+12  Maglev_disturbance
+    Linear disturbance rejection analysis
+
+13  Maglev_linear_nonlinear_comparison
+    Linear and nonlinear full-state feedback comparison
+
+14  Maglev_integral_linear_nonlinear_comparison
+    Linear and nonlinear integral tracking comparison
+
+15  Maglev_final_comparison
+    Observer-based nonlinear controller comparison
+
+ADDITIONAL ANALYSIS
+------------------------------------------------------------
+Nominal linear reference tracking comparison:
+Pole Placement + Integral versus LQR + Integral
+
+SIMULINK MODELS
+------------------------------------------------------------
+01  Maglev_nonlinear.slx
+    Open-loop nonlinear system
+
+02  Maglev_statefeedback.slx
+    Full-state feedback stabilization
+
+03  Maglev_integral_control.slx
+    State feedback with integral action
+
+04  Maglev_observer_control.slx
+    Pole placement with integral action and state observer
+
+05  Maglev_lqr_control.slx
+    LQR with integral action and state observer
+
+FINAL CONTROLLER ARCHITECTURES
+------------------------------------------------------------
+Controller A:
+    Pole Placement + Integral Action + State Observer
+
+Controller B:
+    LQR + Integral Action + State Observer
+
+FINAL PERFORMANCE REQUIREMENTS
+------------------------------------------------------------
+Settling time          <= 0.30 s
+Maximum overshoot      <= 10 %
+Final position error   <= 0.01 mm
+Maximum current        <= 3 A
+Maximum voltage        <= 24 V
+
+RESULTS AND OUTPUTS
+------------------------------------------------------------
+05_Results/
+    Archive/
+    Runs/
+        Figures/
+        Tables/
+        Simulation_Data/
+        Calculation_Logs/
+
+Each execution generates a separate results directory.
+
+Verified reference execution:
+    15 calculation stages
+    15 PNG figures
+    7 CSV tables
+    7 MAT data files
+    1 complete calculation log
+
+PROJECT NOTES
+------------------------------------------------------------
+- The exploratory third-pole sweep uses Ts_design = 0.25 s,
+  Mp_design = 0.10 and pole factors 2:30.
+
+- The selected pole placement controller uses
+  Ts_design = 0.25 s, Mp_design = 0.05 and pole factor 7.
+
+- Historical parametric study results are preserved
+  separately in the Archive directory.
+
+- The Simulink models represent successive stages of
+  controller development.
+
+- Measurement noise is a simulation assumption rather
+  than experimentally measured sensor data.
+
+- Lyapunov stability verification applies to nominal
+  linear homogeneous system dynamics.
+
+- The final nonlinear controller comparison is performed
+  under nominal, noise-free and disturbance-free conditions.
+
+- Both final controllers satisfy the specified performance
+  requirements under the tested conditions.
+
+- Simscape validation and experimental hardware validation
+  were not performed.
+
+- The Unity-based 3D virtual laboratory is a separate
+  supplementary visualization application.
+
+- AI-assisted organization, debugging and documentation
+  support must be disclosed in accordance with course rules.
+
+SOFTWARE ENVIRONMENT
+------------------------------------------------------------
+MATLAB R2023b
+Simulink
+Control System Toolbox
+Symbolic Math Toolbox
+
+EXECUTION
+------------------------------------------------------------
+Open the main project directory in MATLAB.
+
+Run:
+    Maglev_main
+
+============================================================
+END OF PROJECT MAP
