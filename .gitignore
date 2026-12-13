@@ -29,3 +29,15 @@ desktop.ini
 # Editor settings
 .vscode/
 .idea/
+# Unity generated files
+07_Unity_Virtual_Lab/Library/
+07_Unity_Virtual_Lab/Temp/
+07_Unity_Virtual_Lab/Logs/
+07_Unity_Virtual_Lab/Obj/
+07_Unity_Virtual_Lab/UserSettings/
+07_Unity_Virtual_Lab/Build/
+07_Unity_Virtual_Lab/Builds/
+07_Unity_Virtual_Lab/.vs/
+
+*.csproj
+*.sln
