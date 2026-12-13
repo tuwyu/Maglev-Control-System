@@ -399,6 +399,18 @@ The application operates independently of MATLAB
 and serves as a supplementary visualization and
 simulation environment.
 
+### Download and Run the Windows Application
+
+1. Open the [GitHub Release v1.0.0](https://github.com/tuwyu/Maglev-Control-System/releases/tag/v1.0.0).
+2. Download Maglev_Virtual_Lab_Windows_v1.0.0.zip.
+3. Extract all files into a folder.
+4. Launch MaglevVirtualLab.exe.
+5. Select a controller and press Run.
+
+No MATLAB, Simulink or Unity Editor installation is required.
+
+Keep all extracted files and folders together.
+
 ## 15. Scope and Limitations
 
 This project is a simulation-based control engineering study.
