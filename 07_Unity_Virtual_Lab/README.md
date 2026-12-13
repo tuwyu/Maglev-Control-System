@@ -32,6 +32,32 @@ The application extends the accompanying MATLAB and Simulink control engineering
 
 \---
 
+\## Laboratory Preview
+
+
+
+\### Pole Placement with Integral Action
+
+
+
+!\[Pole Placement](../assets/Unity\_Pole\_Placement.png)
+
+
+
+\### Linear Quadratic Integral Control (LQI)
+
+
+
+!\[LQI](../assets/Unity\_LQI.png)
+
+
+
+Both modes provide interactive 3D visualization,
+
+live telemetry, configurable experimental conditions,
+
+real-time response plots and CSV data export.
+
 
 
 \## Quick Start

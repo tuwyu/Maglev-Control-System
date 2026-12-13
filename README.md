@@ -378,11 +378,26 @@ The reported final controller performance results were reproduced following the 
 | Missing MATLAB functions | Verify the required toolboxes |
 | Unexpected numerical results | Avoid mixing different project versions |
 
-## 14. Supplementary Virtual Laboratory
+## 14. Interactive Maglev Virtual Laboratory
 
-A separate Unity-based virtual laboratory was developed to provide interactive three-dimensional visualization of magnetic levitation and controller behavior.
+![Maglev Virtual Laboratory](assets/Unity_LQI.png)
 
-The virtual laboratory is supplementary to the MATLAB and Simulink project and does not constitute independent physical validation.
+An interactive 3D simulation developed using Unity
+and C#, featuring:
+
+- Observer-based Pole Placement and LQI controllers
+- Nonlinear simulation with a fixed-step RK4 solver
+- Adjustable reference position
+- Simulated sensor noise and force disturbances
+- Real-time telemetry and response plots
+- CSV data export
+- Interactive experiment controls
+
+[Explore the Unity Virtual Laboratory](07_Unity_Virtual_Lab/README.md)
+
+The application operates independently of MATLAB
+and serves as a supplementary visualization and
+simulation environment.
 
 ## 15. Scope and Limitations
 
